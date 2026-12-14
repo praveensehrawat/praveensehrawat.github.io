@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Parveen Sehrawat – Java, Spring Boot, React and AI Engineer</title>
+<meta name="description" content="Parveen Sehrawat: B.E. Computer Science student building Java, Spring Boot, React, Node.js, FastAPI, TensorFlow and RAG projects. 350+ LeetCode problems, 3 hackathon finals.">
+<meta name="keywords" content="Parveen Sehrawat, Java developer, Spring Boot, React.js, Node.js, TypeScript, FastAPI, TensorFlow, OpenAI API, RAG, retrieval-augmented generation, machine learning, REST API, Docker, Chandigarh University, portfolio">
+<meta name="author" content="Parveen Sehrawat">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9A%80%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Parveen Sehrawat","jobTitle":"Full-Stack and AI Developer","email":"pits48617@email.com","telephone":"+91-7710100708","alumniOf":{"@type":"CollegeOrUniversity","name":"Chandigarh University"},"knowsAbout":["Java","Spring Boot","React.js","Node.js","TypeScript","FastAPI","TensorFlow","Retrieval-Augmented Generation","REST APIs","Data Structures and Algorithms"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"WarraFix: Evidence-First Warranty Reconciliation and Field Diagnostics Platform","codeRepository":"https://github.com/praveensehrawat/WarraFix","programmingLanguage":["Java","TypeScript","Python"],"author":{"@type":"Person","name":"Parveen Sehrawat"},"dateCreated":"2026-11-17"}</script>
+<style>
+:root{--bg:#F6F2FF;--sf:#FFFFFF;--ink:#1B1233;--mu:#55496E;--ln:#DDD3F2;--v:#6D2FF0;--c:#C42459;--t:#06766C;--on:#FFFFFF;--vt:#EDE4FF;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#120D22;--sf:#1C1533;--ink:#F2EEFF;--mu:#B3A8D1;--ln:#33294F;--v:#A98BFF;--c:#FF7A9E;--t:#3DE0CF;--on:#120D22;--vt:#2A1F4D;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#120D22;--sf:#1C1533;--ink:#F2EEFF;--mu:#B3A8D1;--ln:#33294F;--v:#A98BFF;--c:#FF7A9E;--t:#3DE0CF;--on:#120D22;--vt:#2A1F4D;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 Figtree,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+h1,h2,h3{font-family:Syne,Figtree,system-ui,sans-serif;line-height:1.08;margin:0;letter-spacing:-.02em}
+a{color:var(--v)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--v);outline-offset:3px;border-radius:6px}
+[hidden]{display:none!important}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px;top:0}.skip:focus{left:16px;top:16px;z-index:40;background:var(--v);color:var(--on);padding:8px 14px;border-radius:6px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--ln)}
+header .w{display:flex;align-items:center;gap:18px;height:64px}
+.brand{font:800 1.2rem Syne,sans-serif;color:var(--ink);text-decoration:none;white-space:nowrap}
+nav{flex:1;overflow-x:auto;scrollbar-width:none}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;justify-content:flex-end}
+nav a{display:block;padding:6px 12px;border-radius:999px;color:var(--mu);text-decoration:none;font-weight:500;font-size:.93rem;white-space:nowrap}
+nav a:hover{color:var(--ink)}
+nav a[aria-current="true"]{background:var(--vt);color:var(--ink)}
+#tt{border:1px solid var(--ln);background:var(--sf);color:var(--ink);border-radius:999px;padding:6px 14px;font:500 .9rem Figtree,sans-serif;cursor:pointer}
+.hero{position:relative;isolation:isolate;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:64px 0 40px}
+.hero::before{content:"";position:absolute;inset:0 -24px;z-index:-1;background:radial-gradient(var(--ln) 1px,transparent 1.5px) 0 0/24px 24px;-webkit-mask-image:linear-gradient(#000 30%,transparent);mask-image:linear-gradient(#000 30%,transparent)}
+.hero h1{font-size:clamp(2.8rem,7.4vw,5.4rem);font-weight:800}
+.lead{font-size:1.2rem;color:var(--mu);max-width:34em;margin:22px 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:600;text-decoration:none;border:2px solid var(--v);color:var(--v);background:transparent;font-family:Figtree,sans-serif;font-size:1rem;cursor:pointer}
+.btn.p{background:var(--v);color:var(--on)}
+.btn:hover{background:var(--vt);color:var(--ink)}
+.btn.p:hover{filter:brightness(1.08);background:var(--v);color:var(--on)}
+.resp{background:var(--sf);border:1px solid var(--ln);border-radius:14px;overflow:hidden;box-shadow:0 24px 50px -28px rgba(60,20,140,.45)}
+.resp .bar{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:11px 16px;background:var(--vt);font:600 .84rem Figtree,sans-serif}
+.resp .bar span:last-child{color:var(--t)}
+.dot{display:inline-block;width:9px;height:9px;margin-right:8px;border-radius:50%;background:var(--t);animation:pulse 2.2s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--t) 60%,transparent)}100%{box-shadow:0 0 0 10px transparent}}
+.resp pre{margin:0;padding:18px;overflow-x:auto;font:.88rem/1.75 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.k{color:var(--c)}.s{color:var(--t)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:0 0 24px}
+.stats div{background:var(--sf);border:1px solid var(--ln);border-top:4px solid var(--v);border-radius:12px;padding:18px 20px}
+.stats div:nth-child(2){border-top-color:var(--c)}.stats div:nth-child(3){border-top-color:var(--t)}
+.stats dt{font:800 2.2rem/1 Syne,sans-serif;margin:0 0 6px}
+.stats dd{margin:0;color:var(--mu);font-size:.93rem}
+section{padding:64px 0}
+h2{font-size:clamp(2rem,4.4vw,3rem);margin-bottom:12px}
+h2::before{content:"";display:block;width:46px;height:6px;margin-bottom:16px;border-radius:3px;background:linear-gradient(90deg,var(--v),var(--c),var(--t))}
+.sub{color:var(--mu);max-width:46em;margin:0 0 28px}
+.f{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 24px}
+.f button{border:1px solid var(--ln);background:var(--sf);color:var(--ink);padding:8px 16px;border-radius:999px;font:500 .93rem Figtree,sans-serif;cursor:pointer}
+.f button[aria-pressed="true"]{background:var(--v);border-color:var(--v);color:var(--on)}
+.pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:20px}
+.card{background:var(--sf);border:1px solid var(--ln);border-top:5px solid var(--v);border-radius:14px;padding:26px}
+.card.ai{border-top-color:var(--t)}.card.fe{border-top-color:var(--c)}
+.card.big{grid-column:1/-1;border-top-width:6px}
+.card h3{font-size:1.5rem;margin:6px 0 12px}
+.card .m{color:var(--mu);font-size:.92rem;font-weight:500}
+.card ul.l{margin:12px 0 0;padding-left:1.1em}
+.card ul.l li{margin:0 0 8px}
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:32px}
+.chips{margin:0}
+.chip{display:inline-block;margin:0 6px 6px 0;padding:3px 11px;border-radius:999px;font-size:.84rem;font-weight:500;background:color-mix(in srgb,var(--k,var(--mu)) 15%,transparent);border:1px solid color-mix(in srgb,var(--k,var(--mu)) 42%,transparent)}
+.tg{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:14px 0 0;padding:0}
+.tg li{margin:0;padding:3px 11px;border-radius:999px;font-size:.82rem;font-weight:500;background:var(--vt)}
+.flow{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(5,1fr);gap:10px;padding:0;margin:22px 0}
+.flow li{counter-increment:s;background:var(--bg);border:1px solid var(--ln);border-top:3px solid var(--v);border-radius:10px;padding:12px;font-size:.88rem;line-height:1.4;color:var(--mu)}
+.flow li:nth-child(even){border-top-color:var(--c)}.flow li:nth-child(3){border-top-color:var(--t)}
+.flow li::before{content:counter(s);display:block;font:800 1.15rem Syne,sans-serif;color:var(--v)}
+.flow b{display:block;margin-bottom:4px;color:var(--ink);font-size:.95rem}
+details{margin-top:18px;border-top:1px solid var(--ln);padding-top:14px}
+summary{cursor:pointer;font-weight:600;color:var(--v)}
+details p{max-width:70ch}
+.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
+.sk{background:var(--sf);border:1px solid var(--ln);border-left:5px solid var(--k,var(--mu));border-radius:12px;padding:20px 22px}
+.sk h3{font-size:1.1rem;margin-bottom:12px}
+.sk[data-c="be"]{--k:var(--v)}.sk[data-c="ai"]{--k:var(--t)}.sk[data-c="fe"]{--k:var(--c)}
+.chips:not(:has(.chip)){color:var(--mu)}
+.eg{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.eg article{background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:20px 22px}
+.eg h3{font-size:1.25rem;margin:4px 0 8px}
+.eg p{margin:4px 0;color:var(--mu)}
+.ac{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.ac li{background:var(--sf);border:1px solid var(--ln);border-left:5px solid var(--c);border-radius:12px;padding:16px 20px}
+.ac li:nth-child(2n){border-left-color:var(--t)}.ac li:nth-child(3n){border-left-color:var(--v)}
+.ct{background:var(--v);color:var(--on);border-radius:20px;padding:44px 36px}
+.ct h2{color:var(--on)}.ct h2::before{background:var(--on)}
+.ct a{color:var(--on)}
+.big-m{font:800 clamp(1.3rem,4.2vw,2.4rem)/1.2 Syne,sans-serif;word-break:break-all}
+.ct .btn{border-color:var(--on);color:var(--on)}
+.ct .btn:hover{background:var(--on);color:var(--v)}
+footer{padding:32px 0 48px;color:var(--mu);font-size:.9rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media (max-width:860px){
+ .hero{grid-template-columns:1fr;gap:34px;padding:40px 0 28px}
+ .stats{grid-template-columns:repeat(2,1fr)}
+ .two{grid-template-columns:1fr}
+ .flow{grid-template-columns:1fr}
+ header .w{gap:10px}
+ .brand{font-size:1.05rem}
+ body{font-size:16px}
+ .ct{padding:32px 22px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.dot{animation:none}}
+@media print{header,.f,#tt,.btns{display:none}body{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+<header><div class="w">
+ <a class="brand" href="#top">Parveen Sehrawat</a>
+ <nav aria-label="Primary"><ul>
+  <li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#education">Education</a></li><li><a href="#achievements">Achievements</a></li><li><a href="#contact">Contact</a></li>
+ </ul></nav>
+ <button id="tt" type="button" aria-label="Switch light and dark theme">Theme</button>
+</div></header>
+
+<main id="top"><div class="w">
+ <div class="hero">
+  <div>
+   <h1>Parveen Sehrawat</h1>
+   <p class="lead">Computer science student who builds Java and Spring Boot back ends, React front ends, and AI features with retrieval, OCR and machine learning that people can trust.</p>
+   <div class="btns">
+    <a class="btn p" href="#projects">See my projects</a>
+    <a class="btn" href="mailto:pits48617@email.com">Email me</a>
+    <a class="btn" href="https://github.com/praveensehrawat/WarraFix">WarraFix on GitHub</a>
+   </div>
+  </div>
+  <aside class="resp" aria-label="Quick profile">
+   <div class="bar"><span><i class="dot"></i>GET /api/engineers/parveen-sehrawat</span><span>200 OK</span></div>
+<pre><span class="k">"name"</span>: <span class="s">"Parveen Sehrawat"</span>,
+<span class="k">"role"</span>: <span class="s">"Full-stack and AI developer"</span>,
+<span class="k">"degree"</span>: <span class="s">"B.E. CSE, Chandigarh University"</span>,
+<span class="k">"base"</span>: <span class="s">"Mohali, Punjab, India"</span>,
+<span class="k">"backend"</span>: [<span class="s">"Java"</span>, <span class="s">"Spring Boot"</span>, <span class="s">"Node.js"</span>, <span class="s">"FastAPI"</span>],
+<span class="k">"frontend"</span>: [<span class="s">"React"</span>, <span class="s">"TypeScript"</span>],
+<span class="k">"ai"</span>: [<span class="s">"RAG"</span>, <span class="s">"TensorFlow"</span>, <span class="s">"OpenAI API"</span>, <span class="s">"PaddleOCR"</span>],
+<span class="k">"databases"</span>: [<span class="s">"MySQL"</span>, <span class="s">"PostgreSQL"</span>, <span class="s">"MongoDB"</span>],
+<span class="k">"hackathon_finals"</span>: 3</pre>
+  </aside>
+ </div>
+
+ <dl class="stats" aria-label="Highlights">
+  <div><dt data-n="350" data-s="+">350+</dt><dd>LeetCode problems solved, top 15% performer</dd></div>
+  <div><dt data-n="3">3</dt><dd>Hackathon finals at Chandigarh University and IIT Ropar</dd></div>
+  <div><dt data-n="4">4</dt><dd>Full-stack projects shipped in 2025 and 2026</dd></div>
+  <div><dt data-n="45" data-s="+">45+</dt><dd>REST API endpoints built across projects</dd></div>
+ </dl>
+
+ <section id="about">
+  <h2>About</h2>
+  <p class="sub" style="font-size:1.15rem">I am a B.E. Computer Science and Engineering student at Chandigarh University. I design secure REST APIs with Spring Boot and Node.js, build responsive React interfaces, and add machine learning and retrieval-augmented generation where it makes the product better, from recommendations to forecasting to source-cited reports. I practice data structures and algorithms regularly and compete in hackathons.</p>
+ </section>
+
+ <section id="projects">
+  <h2>Projects</h2>
+  <p class="sub">Four full-stack builds, from a commerce platform to an offline-first field tool. Filter by the stack you care about.</p>
+  <div class="f" role="group" aria-label="Filter projects">
+   <button type="button" data-f="all" aria-pressed="true">All</button>
+   <button type="button" data-f="spring" aria-pressed="false">Spring Boot</button>
+   <button type="button" data-f="node" aria-pressed="false">Node.js</button>
+   <button type="button" data-f="python" aria-pressed="false">Python and RAG</button>
+  </div>
+  <div class="pg">
+   <article class="card big" data-cat="spring python">
+    <span class="m">Nov 2026 · Full-Stack Architect and Developer</span>
+    <h3>WarraFix: Evidence-First Warranty Reconciliation and Field Diagnostics Platform</h3>
+    <p>An offline-first workspace for independent appliance repair technicians. It checks warranty coverage and BIS/OEM safety recalls with a deterministic rules engine, then produces a signed, source-cited evidence packet. <a href="https://github.com/praveensehrawat/WarraFix">View the repository on GitHub</a></p>
+    <ol class="flow" aria-label="WarraFix evidence pipeline"><li><b>Raw evidence</b>Photos, bills and rating plates hashed with SHA-256</li><li><b>OCR proposal</b>PaddleOCR reads the plate and invoice</li><li><b>Human verification</b>The technician confirms every fact</li><li><b>Rule evaluation</b>Easy Rules checks approved OEM clauses</li><li><b>Signed evidence packet</b>Source-cited A4 PDF with a SHA-256 seal</li></ol>
+    <div class="two">
+     <ul class="l" style="margin:0;padding-left:1.1em">
+      <li>Engineered an offline-first full-stack platform where technicians open cases, confirm OCR facts, screen recalls and evaluate warranty rules with no signal, using a local IndexedDB mirror and a mutation queue.</li>
+      <li>Implemented a deterministic Easy Rules 4.1.0 adjudication engine with mandatory human fact verification, five defensible coverage states, BIS/OEM recall screening, SHA-256 evidence hashing and OpenPDF A4 packets.</li>
+      <li>Built dual-portal role-based access control (ADMIN and tenant-isolated TECHNICIAN) with audited overrides, 17 JUnit 5 and MockMvc tests, and GitHub Actions CI.</li>
+      <li>Designed an interactive diagnostics UI with a 6-node SVG appliance topology, a 5-axis evidence radar, an error-code decrypter and doorstep scripts in 5 languages with Web Speech API readout.</li>
+      <li>Integrated a Python FastAPI microservice for PaddleOCR parsing and 384-dimension semantic plus BM25 clause retrieval in MongoDB that grounds report drafting in cited sources (a RAG pipeline), backed by a circuit-broken in-memory fallback.</li>
+     </ul>
+     <div>
+      <ul class="tg" style="margin-top:0" aria-label="Technologies"><li>Java 21</li><li>Spring Boot 3.4.3</li><li>Easy Rules</li><li>OpenPDF</li><li>React 18</li><li>TypeScript</li><li>Vite</li><li>Dexie IndexedDB</li><li>Python 3.12</li><li>FastAPI</li><li>MongoDB</li><li>Docker</li></ul>
+      <ul class="tg" aria-label="Coverage outcomes"><li>SUPPORTED_BY_EVIDENCE</li><li>POTENTIAL_COVERAGE</li><li>NOT_SUPPORTED_BY_KNOWN_RULE</li><li>UNABLE_TO_DETERMINE</li><li>SOURCE_REVIEW_REQUIRED</li></ul>
+     </div>
+    </div>
+    <details><summary>Read the full case study</summary>
+     <p><strong>Problem.</strong> Independent technicians face opaque warranty clauses (parts-only cover with billable labor), no central portal for BIS and OEM safety recalls, and lost bills plus basement dead zones with no signal.</p>
+     <p><strong>Solution.</strong> A deterministic Java 21 and Spring Boot rules core evaluates only human-approved OEM clauses, so no language model decides coverage. It returns an Unknown panel (what we know, what we do not know, what to ask next) and explicit NO_MATCH_IN_CHECKED_SOURCES disclosures instead of false safe guarantees.</p>
+     <p><strong>Reliability.</strong> Every upload gets a SHA-256 checksum and a sanitized storage path. A non-blocking MongoFallbackGuard serves cached deterministic evaluations in milliseconds when MongoDB is absent. The admin portal adds live KPIs, territory workload, rule and bulletin management and an immutable audit log.</p>
+    </details>
+   </article>
+
+   <article class="card" data-cat="spring">
+    <span class="m">Mar – May 2026 · Full-stack</span>
+    <h3>AI-Powered Hyperlocal Smart Commerce Platform</h3>
+    <ul class="l">
+     <li>Built an AI-powered commerce platform with location-based discovery for 1000+ concurrent users, 99.5% uptime and a 40% engagement improvement.</li>
+     <li>Implemented JWT authentication with Spring Security and role-based access for 5+ user roles, and built 20+ RESTful API endpoints.</li>
+     <li>Engineered real-time inventory management with 40% faster queries, and a recommendation engine that increased conversion by 35%.</li>
+    </ul>
+    <ul class="tg" aria-label="Technologies"><li>React.js</li><li>Java</li><li>Spring Boot</li><li>Google Maps API</li><li>JWT</li><li>Hibernate</li></ul>
+   </article>
+
+   <article class="card ai" data-cat="node">
+    <span class="m">Sep – Nov 2025 · Machine learning</span>
+    <h3>SolarIQ Enterprise: Solar ROI Analytics Platform</h3>
+    <ul class="l">
+     <li>Developed a solar sizing and ROI estimation engine processing 500+ vendor specifications with 92% accuracy for 100+ installations.</li>
+     <li>Implemented ML-based vendor matching that cut selection time by 60%, and a REST API with 15+ endpoints handling 10,000+ monthly requests.</li>
+     <li>Reduced dashboard load time from 2.5s to 600ms and integrated TensorFlow solar production forecasting at 88% accuracy.</li>
+    </ul>
+    <ul class="tg" aria-label="Technologies"><li>React.js</li><li>Node.js</li><li>TensorFlow</li><li>Analytics Dashboard</li></ul>
+   </article>
+
+   <article class="card fe" data-cat="node">
+    <span class="m">Feb – Apr 2025 · Natural language</span>
+    <h3>TaskFlow AI: Intelligent Task Scheduling</h3>
+    <ul class="l">
+     <li>Built an AI task management platform with natural language processing (OpenAI) at 85% command accuracy, automating 70% of manual task creation.</li>
+     <li>Implemented JWT authentication, CRUD operations and Google Calendar integration for workflow automation.</li>
+     <li>Designed a responsive interface for desktop and mobile (35% mobile conversion) with a 50% productivity improvement and 55% issue reduction.</li>
+    </ul>
+    <ul class="tg" aria-label="Technologies"><li>React.js</li><li>Node.js</li><li>MongoDB</li><li>OpenAI API</li><li>Google Calendar API</li></ul>
+   </article>
+  </div>
+ </section>
+
+ <section id="skills">
+  <h2>Skills</h2>
+  <p class="sub">Grouped by where I use them: purple for back end, teal for AI, coral for front end.</p>
+  <div class="sg">
+   <div class="sk"><h3>Languages</h3><p class="chips">Java, Python, SQL, JavaScript, TypeScript, HTML, CSS</p></div>
+   <div class="sk" data-c="be"><h3>Java and Spring Boot</h3><p class="chips">Spring Framework, Spring Boot, Spring MVC, Spring Data JPA, Spring Security, Microservices, Hibernate, Maven, JDBC, Easy Rules, OpenPDF, JUnit 5, MockMvc, Object-Oriented Programming</p></div>
+   <div class="sk" data-c="ai"><h3>AI tools and APIs</h3><p class="chips">Retrieval-Augmented Generation (RAG), OpenAI API, Claude, ChatGPT, GitHub Copilot, Cursor, TensorFlow, PaddleOCR, Sentence Embeddings, Semantic Search, Hybrid Vector and BM25 Search, Reciprocal Rank Fusion, MongoDB Vector Search, Vector Databases, LangChain, Hugging Face, Grounded Generation with Source Citations, Hallucination Reduction, Human-in-the-Loop AI, Prompt Engineering, LLM Integration, Natural Language Processing, Web Speech API</p></div>
+   <div class="sk" data-c="ai"><h3>Python and ML</h3><p class="chips">Flask, FastAPI, Pandas, NumPy, Matplotlib, TensorFlow, Machine Learning, Supervised and Unsupervised Learning, Train/Test Split, Overfitting, Precision and Recall</p></div>
+   <div class="sk" data-c="fe"><h3>Web development</h3><p class="chips">RESTful APIs, HTTP, React.js, Node.js, TypeScript, Vite, Progressive Web Apps, IndexedDB (Dexie), Offline-First Design, JWT Authentication, Role-Based Access Control, MVC Architecture, CRUD Operations, JSON, XML</p></div>
+   <div class="sk" data-c="be"><h3>Databases</h3><p class="chips">MySQL, PostgreSQL, MongoDB, MongoDB Atlas, Oracle, SQL Joins, Indexing, SQL Query Optimization, Database Design, ACID Compliance, NoSQL</p></div>
+   <div class="sk"><h3>Development tools</h3><p class="chips">Git, GitHub, GitHub Actions CI/CD, Docker, Docker Compose, Visual Studio Code, IntelliJ IDEA, Postman, Apache Tomcat, Design Patterns, System Design</p></div>
+   <div class="sk"><h3>Core computer science</h3><p class="chips">Data Structures and Algorithms, Arrays, Hashing, Trees, Graphs, Sorting, Complexity Analysis, Operating Systems, Computer Networks, DBMS</p></div>
+  </div>
+ </section>
+
+ <section id="education">
+  <h2>Education</h2>
+  <div class="eg">
+   <article><span class="m">2023 – Present · Mohali, Punjab</span><h3>Chandigarh University</h3><p>B.E. in Computer Science and Engineering, CGPA 7.0.</p><p>Coursework: Data Structures, Operating Systems, Computer Networks, Artificial Intelligence and Machine Learning, Database Management System.</p></article>
+   <article><span class="m">2021 – 2022 · Charkhi Dadri, Haryana</span><h3>Arya Public School</h3><p>Intermediate (CBSE), 69%.</p></article>
+   <article><span class="m">2019 – 2020 · Charkhi Dadri, Haryana</span><h3>Base Model School</h3><p>Matriculation (CBSE), 80%.</p></article>
+  </div>
+ </section>
+
+ <section id="achievements">
+  <h2>Achievements and Certifications</h2>
+  <ul class="ac">
+   <li><strong>Competitive programming:</strong> solved 350+ data structure and algorithm problems on LeetCode, a top 15% performer.</li>
+   <li><strong>Zinnovatio-2.0 Hackathon:</strong> finalist at Chandigarh University (2025), top 5 among 200+ participants.</li>
+   <li><strong>IIT Ropar AI-Fusion Hackathon:</strong> finalist in the AI and Machine Learning category (2025).</li>
+   <li><strong>IIT Ropar AI Imagination Hackathon:</strong> finalist (2025).</li>
+   <li><strong>Silver Olympiad:</strong> 2nd place in a school-level competition.</li>
+  </ul>
+ </section>
+
+ <section id="contact">
+  <div class="ct">
+   <h2>Contact</h2>
+   <p style="max-width:34em;font-size:1.15rem">I am open to internships and entry-level software roles. Email is the fastest way to reach me.</p>
+   <p class="big-m"><a href="mailto:pits48617@email.com" id="em">pits48617@email.com</a></p>
+   <div class="btns">
+    <button class="btn" type="button" id="cp">Copy email</button>
+    <a class="btn" href="tel:+917710100708">Call +91-7710100708</a>
+   </div>
+  </div>
+ </section>
+</div></main>
+
+<footer class="w"><span>Parveen Sehrawat, B.E. Computer Science and Engineering, Chandigarh University.</span><a href="#top">Back to top</a></footer>
+
+<script>
+(function(){
+var d=document,r=d.documentElement;
+try{var s=localStorage.getItem("th");if(s)r.setAttribute("data-theme",s)}catch(e){}
+d.getElementById("tt").onclick=function(){var t=r.getAttribute("data-theme");var dark=t?t==="dark":matchMedia("(prefers-color-scheme:dark)").matches;var n=dark?"light":"dark";r.setAttribute("data-theme",n);try{localStorage.setItem("th",n)}catch(e){}};
+d.querySelectorAll(".chips").forEach(function(p){var a=p.textContent.split(",");p.textContent="";a.forEach(function(x){var c=d.createElement("span");c.className="chip";c.textContent=x.trim();p.appendChild(c)})});
+var bs=d.querySelectorAll(".f button"),cs=d.querySelectorAll(".pg .card");
+bs.forEach(function(b){b.onclick=function(){bs.forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});var f=b.dataset.f;cs.forEach(function(c){c.hidden=!(f==="all"||c.dataset.cat.split(" ").indexOf(f)>-1)})}});
+var cp=d.getElementById("cp");cp.onclick=function(){try{navigator.clipboard.writeText("pits48617@email.com").then(function(){cp.textContent="Copied"},function(){cp.textContent="Select the email above"})}catch(e){cp.textContent="Select the email above"}};
+if("IntersectionObserver"in window){
+var ls=d.querySelectorAll("nav a");
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){ls.forEach(function(a){a.setAttribute("aria-current",a.getAttribute("href")==="#"+e.target.id?"true":"false")})}})},{rootMargin:"-45% 0px -50% 0px"});
+d.querySelectorAll("main section").forEach(function(x){so.observe(x)});
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches){
+var st=d.querySelector(".stats"),go=new IntersectionObserver(function(es){if(es[0].isIntersecting){go.disconnect();st.querySelectorAll("dt").forEach(function(t){var n=+t.dataset.n,sf=t.dataset.s||"",t0=null;function f(ts){t0=t0||ts;var p=Math.min((ts-t0)/900,1);t.textContent=Math.round(n*p)+(p===1?sf:"");if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)})}},{threshold:.4});go.observe(st)}}
+})();
+</script>
+</body>
+</html>
